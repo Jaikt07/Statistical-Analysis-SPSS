@@ -27,4 +27,5 @@ Prior to analysis, I conducted a data screening process to examine dataset relia
 💡**Key Findings**
 
 All calculated Z-scores feel within the acceptable ±1.96 range for both variables across genders. The Kolmogorov-Smirnov tests were non-significant (p > .05), and visual inspection of histograms confirmed approximately symmetrical distributions.
+
 **Conclusion**: The data satisfied the research assumption of normality, meaning parametric tests could safely proceed.
