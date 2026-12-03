@@ -31,6 +31,7 @@ All calculated Z-scores feel within the acceptable ±1.96 range for both variabl
 **Conclusion**: The data satisfied the research assumption of normality, meaning parametric tests could safely proceed.
 
 ##📸Visual Outputs
+
 <img width="296" height="337" alt="Task 1 Extract" src="https://github.com/user-attachments/assets/a5b3a27d-ef1f-49a2-b7b9-d1b48c85aa93" />
 
 <img width="299" height="344" alt="Task 1 Appendix " src="https://github.com/user-attachments/assets/856f144b-03e4-487e-8758-8445193e9f30" />
